@@ -1,0 +1,21 @@
+.footer-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-wrapper > .footer{
+    display: flex;
+    justify-content: center;
+    width: 500px;
+    color: white;
+    background-color: rgb(58, 58, 58);
+    border: 2px solid rgb(124, 124, 124);
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.footer-wrapper > .footer span{
+    text-transform: uppercase;
+    font-weight: 900;
+}
